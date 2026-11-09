@@ -1,0 +1,5 @@
+Method,Top-ranked feature,Cases
+SHAP,MolLogP,78
+SHAP,MolMR,1
+LIME,MolLogP,72
+LIME,BalabanJ,2
