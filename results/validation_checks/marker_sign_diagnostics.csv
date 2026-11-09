@@ -1,0 +1,3 @@
+Prediction rule,Correct signs,Compounds,Agreement (%)
+LIME effect sign,180,200,90.0
+Always positive,180,200,90.0
