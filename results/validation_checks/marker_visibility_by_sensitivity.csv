@@ -1,0 +1,5 @@
+Method,Marker-effect group,Compounds,Marker in top 3,Presence rate (%)
+SHAP,At least 0.5 logS,136,134,98.52941176470588
+SHAP,Below 0.5 logS,64,59,92.1875
+LIME,At least 0.5 logS,136,136,100.0
+LIME,Below 0.5 logS,64,60,93.75
