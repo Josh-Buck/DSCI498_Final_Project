@@ -1,0 +1,7 @@
+condition,method,compounds,marker_values_changed,sensitive_compounds,below_threshold_compounds,spearman_absolute_quantity_vs_flip,top_1_sensitive_count,top_1_below_threshold_count,top_3_sensitive_count,top_3_below_threshold_count,top_5_sensitive_count,top_5_below_threshold_count,lime_mean_point_error_logS,lime_mean_marker_effect_error_logS
+preserved,SHAP,200,0,136,64,0.893908268138156,57,7,134,59,136,63,,
+preserved,LIME,200,0,136,64,0.5570535941302055,62,14,136,60,136,62,1.004281711051745,0.6788643710374415
+removed,SHAP,200,113,136,64,0.9185696531688275,58,8,135,47,136,64,,
+removed,LIME,200,113,136,64,0.5589143920457524,62,14,136,60,136,62,1.1428636047970964,0.6783631154980747
+reversed,SHAP,200,200,136,64,0.9288989191474294,60,7,134,44,136,64,,
+reversed,LIME,200,200,136,64,0.5599404184659331,62,14,136,60,136,62,1.2025271129818957,0.6780013657508726
