@@ -1,4 +1,4 @@
 Comparison,Compounds,Pearson_r
 SHAP magnitude vs absolute forest effect,200,0.9397048663166195
-LIME signed effect vs signed forest effect,200,0.5986434270589128
-LIME magnitude vs absolute forest effect,200,0.6188175763398046
+LIME signed effect vs signed forest effect,200,0.5986434270589127
+LIME magnitude vs absolute forest effect,200,0.6188175763398045
