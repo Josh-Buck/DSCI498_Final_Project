@@ -1,0 +1,2 @@
+below_threshold_compounds,abs_flip_under_0.1,abs_flip_at_least_0.3,median_abs_flip_logS,smallest_flip_InChIKey,smallest_flip_logS,smallest_flip_shap_logS
+64,21,20,0.18302892885352096,YGDPIDTZOQGPAX-UHFFFAOYSA-N,0.0,0.2589324096059602
