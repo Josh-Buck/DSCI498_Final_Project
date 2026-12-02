@@ -14,8 +14,20 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
 
-Run the notebooks in numerical order from the repo root. Notebook 01 trains the two forests and creates `artifacts/baseline_experiment.joblib`, which later notebooks use. Notebook 10 extends the explanation audit to all 1,997 held-out compounds and reuses any existing SHAP checkpoints in `results/full_test_audit/shap_chunks/`.
+**Review the results.** The CSVs and figures are included in the repository. See
+the links below to inspect them without training the models or rerunning the
+notebooks.
 
+**Run a specific analysis.** From a fresh clone, run Notebook 01 first if the
+analysis needs the trained models. It creates `artifacts/baseline_experiment.joblib`
+locally. Later notebooks can use the committed intermediate results when their
+inputs are available.
+
+**Reproduce everything from scratch.** Run Notebooks 01 through 10 in order from
+the repository root. Notebook 10 reuses existing SHAP checkpoints in
+`results/full_test_audit/shap_chunks/`. To recompute SHAP from scratch, move that
+folder aside in your working copy before running Notebook 10. The original
+full-test SHAP run took about 15 minutes for me.
 ## Where to find the results
 
 | Result | Location |
