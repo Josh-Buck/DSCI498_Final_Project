@@ -1,0 +1,5 @@
+# Can Short Explanations Reveal a Planted Shortcut in Aqueous Solubility Prediction?
+
+This is my final project for DSCI 498, explainable AI. This project tests whether short model explanations reveal a shortcut learned by a random forest. I trained two forests to predict aqueous solubility using AqSolDB. The first used molecular descriptors alone, and the second also received an artificial marker correlated with solubility. By flipping the marker while keeping each compound's descriptors fixed, I measured how much the model relied on it.
+
+I used SHAP and LIME to explain individual predictions and permutation importance to measure how shuffling the marker affected overall prediction error. Across 1,997 held-out compounds, the marker changed the prediction by at least 0.5 logS for 1,343 compounds. Among those 1,343 cases, SHAP showed the marker in the top three for 99.3%, and LIME showed it for all of them. The marker also appeared in most explanations below that threshold, so seeing it in a short list told us little about how much it mattered for a given prediction.
