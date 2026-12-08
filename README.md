@@ -24,10 +24,12 @@ locally. Later notebooks can use the committed intermediate results when their
 inputs are available.
 
 **Reproduce everything from scratch.** Run Notebooks 01 through 10 in order from
-the repository root. Notebook 10 reuses existing SHAP checkpoints in
-`results/full_test_audit/shap_chunks/`. To recompute SHAP from scratch, move that
-folder aside in your working copy before running Notebook 10. The original
-full-test SHAP run took about 15 minutes for me.
+the repository root. Notebook 10 validates each saved SHAP checkpoint in
+`results/full_test_audit/shap_chunks/` against the saved model artifact, ordered
+test inputs, background sample, and explanation settings. It recomputes missing,
+mismatched, or invalid chunks. To recompute every SHAP chunk, move the checkpoint
+folder aside before running Notebook 10.
+
 ## Where to find the results
 
 | Result | Location |
