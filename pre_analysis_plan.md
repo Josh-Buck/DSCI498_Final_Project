@@ -1,6 +1,6 @@
 # Solubility explanation project: plan before model results
 
-Recorded on October 31, 2026, before fitting any project model. Source documentation and a preview of the data have been inspected. No project model results have been examined yet at this point.
+Recorded on October 31, 2026, before fitting any project model. Later added to the project repo with minimal modifications. Source documentation and a preview of the data have been inspected. No project model results have been examined yet at this point.
 
 ## Question and hypotheses
 
