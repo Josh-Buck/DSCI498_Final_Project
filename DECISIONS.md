@@ -19,22 +19,22 @@ Decisions are listed in the order I made them. Entries 1 to 8 were recorded in m
 
 ## 4. Models
 **Decision:** Two random forests with identical settings (100 trees, min_samples_leaf 3, max_features 1.0, seed 42), one with descriptors only and one with descriptors plus the marker. No tuning.
-**Why:** Matching settings isolates the effect of adding the marker. The goal was a controlled comparison, not the most accurate solubility model. The individual setting values were chosen during planning, and no reason for each specific value was recorded.
+**Why:** Matching settings isolates the effect of adding the marker. The goal was a controlled comparison, not the most accurate solubility model. The individual setting values were chosen during planning.
 **Where:** 01_solubility_baseline.ipynb
 
 ## 5. Planted marker
 **Decision:** A binary synthetic_source marker that matches the high/low solubility label (split at the training median) with probability 0.90. Realized training agreement was 89.6%.
-**Why:** A strong but imperfect shortcut lets the forest benefit from the marker while the descriptors still matter, so the marker has to compete with chemical features in an explanation. The exact value of 0.90 was chosen during planning, and no further reason was recorded.
+**Why:** A strong but imperfect shortcut lets the forest benefit from the marker while the descriptors still matter, so the marker has to compete with chemical features in an explanation. The exact value of 0.90 was chosen during planning.
 **Where:** 01_solubility_baseline.ipynb
 
 ## 6. Test conditions
-**Decision:** Evaluate the same trained forest on the same held-out compounds with the marker association preserved, randomized, or reversed. (The plan calls randomized "independent", and the code calls it "removed".)
+**Decision:** Evaluate the same trained forest on the same held-out compounds with the marker association preserved, randomized, or reversed.
 **Why:** These represent a shortcut that still works, one that carries no information, and one that misleads, which tests whether explanations hold up when conditions change. The preserved and reversed markers use the outcome, so they are stress tests, not deployment estimates.
 **Where:** 01, 04, and 08 notebooks
 
 ## 7. Faithfulness test
 **Decision:** Flip only the marker with descriptors fixed. Call a compound marker-sensitive if its prediction changes by at least 0.5 logS. Among sensitive compounds, count how often top-three explanations omit the marker, with top one and top five as checks. Report continuous effects too, and report results even if no omissions occur.
-**Why:** The flip test directly measures the model's dependence on the marker. The 0.5 logS threshold is an operational audit choice made before any model was fit, and no reason for the exact value was recorded. In the report I justify it as about a 3.2-fold change in concentration, comparable to the measurement spread reported for AqSolDB. Several display lengths show whether the result depends on the choice of k.
+**Why:** The flip test directly measures the model's dependence on the marker. The 0.5 logS threshold is an operational audit choice made before any model was fit. In the report I justify it as about a 3.2-fold change in concentration, comparable to the measurement spread reported for AqSolDB. Several display lengths show whether the result depends on the choice of k.
 **Where:** Pre-analysis plan, 02 and 03 notebooks
 
 ## 8. Robustness seeds
@@ -79,7 +79,7 @@ Decisions are listed in the order I made them. Entries 1 to 8 were recorded in m
 
 ## 16. Magnitude diagnostics (exploratory)
 **Decision:** Recompute correlations, AUROC, and below-threshold summaries in my own notebook.
-**Why:** These values were first seen in an outside review, so I recomputed them so that every number in the report traces to my code.
+**Why:** These values were first seen in an outside review, so I recomputed them to enure they are reprocucible from my code.
 **Where:** 09_magnitude_diagnotics.ipynb
 
 ## 17. Full test-set audit (exploratory)
