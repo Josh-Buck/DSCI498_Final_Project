@@ -1,6 +1,6 @@
 # Project decision log
 
-Decisions are listed in the order I made them. Entries 1 to 8 were recorded in my pre-analysis plan (docs/pre_analysis_plan.md) before I fit any model. Later entries were made after seeing results, and exploratory work is labeled as such. I planned the early design with AI assistance, as described in my AI-use reflection.
+Decisions are listed in the order I made them. Entries 1 to 8 were recorded in my pre-analysis plan (pre_analysis_plan.md) before I fit any model. Later entries were made after seeing results, and exploratory work is labeled as such. I planned the early design with AI assistance, as described in my AI-use reflection.
 
 ## 1. Research question and stakeholder
 **Decision:** Test whether short SHAP and LIME explanations keep evidence of a planted nonchemical shortcut, for a pharmaceutical scientist prioritizing compounds for laboratory solubility testing, using the simplicity principle.
