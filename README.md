@@ -39,3 +39,8 @@ folder aside before running Notebook 10.
 | Top-k marker visibility across the full test set | [`results/full_test_audit/marker_presence_by_group.csv`](results/full_test_audit/marker_presence_by_group.csv) |
 | Correlation between explanation magnitude and the direct marker-flip effect | [`results/full_test_audit/magnitude_summary.csv`](results/full_test_audit/magnitude_summary.csv) |
 | Figures | [`figures/`](figures/) |
+
+## Project records
+- [Decision log](DECISIONS.md)
+- [Pre-analysis plan](pre_analysis_plan.md)
+- [AI-use reflection](AI_USE_REFLECTION.md)
